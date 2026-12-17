@@ -2,7 +2,9 @@
 title: "Los guapos de La Habana: cuando el honor se convertía en leyenda"
 date: 2026-12-17
 image: /assets/images/guapos.webp
+excerpt: "Descubre quiénes eran los guapos de La Habana, sus códigos de honor y su influencia en la cultura popular cubana."
 ---
+
 
 ¿Qué hacía que un hombre fuera considerado guapo en la antigua Habana? No bastaba con tener fuerza física ni estar dispuesto a pelear. La guapería constituía una forma de alcanzar reconocimiento social mediante la valentía, la reputación y la defensa del honor. Comprender este fenómeno nos permite descubrir una faceta de la historia cubana que pocas veces aparece en los libros escolares.
 

@@ -5,10 +5,10 @@ author: "Daniel Motola-Pedroso"
 category: "Historia de Cuba"
 tags: ["Cubanos Exitosos", "Vida cotidiana"]
 description: "Celia Cruz"
-cover: "/images/celiafama.webp"
+cover: "/assets/images/celiafama.webp"
 ---
 
-![Celia Cruz](/images/celiafama.webp)
+![Celia Cruz](/assets/images/celiafama.webp)
 
 Celia Cruz hace historia en el Salón de la Fama del Rock & Roll
 
